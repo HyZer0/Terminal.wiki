@@ -1,0 +1,24 @@
+1. Minttyのホームディレクトリにある ".minttyrc" ファイルに以下を保存する<br>
+<pre># BoldAsFont=-1
+# MiddleClickAction=extend
+# RightClickAction=paste
+# Columns=150
+# Rows=50
+# FontHeight=10
+BoldAsFont=no
+# Transparency=high
+Transparency=15
+FontIsBold=no
+FontHeight=10
+CursorColour=255,0,0
+CursorType=block
+Locale=ja_JP
+Charset=UTF-8
+BackspaceSendsBS=yes
+RightClickAction=paste
+ClicksTargetApp=no
+CursorBlinks=yes
+FontSmoothing=default
+CopyOnSelect=yes
+Columns=150
+Rows=50</pre>
